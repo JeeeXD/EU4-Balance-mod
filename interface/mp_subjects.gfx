@@ -1,0 +1,17 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_icon_chima"
+		texturefile = "gfx//interface//icon_chima_subject_type.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_diplomacy_amchima"
+		texturefile = "gfx//interface//icon_diplomacy_am_chima_subject_type.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_diplomacy_leadchima"
+		texturefile = "gfx//interface//icon_diplomacy_lead_chima_subject_type.dds"
+		loadType = "INGAME"
+	}
+}

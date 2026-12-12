@@ -16,6 +16,7 @@ country_decisions = {
 			}
 			NOT = { tag = HLR }
 			NOT = { tag = ROM }
+			NOT = { tag = BYZ }
 			NOT = { tag = PAP }
 			NOT = { exists = ROM }
 			OR = {
@@ -170,6 +171,7 @@ country_decisions = {
 			}
 			NOT = { tag = HLR }
 			NOT = { tag = ROM }
+			NOT = { tag = BYZ }
 			NOT = { tag = PAP }
 			NOT = { exists = ROM }
 			OR = {

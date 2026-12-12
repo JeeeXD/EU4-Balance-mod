@@ -133,8 +133,9 @@ monarchy = {
 				ilkhanate_government_reform
 				songhai_desert_empire
 				kitara_lake_federation
-
+				chima
 				polynesian_kingdom
+				
 			}
 		}
 		hereditary_vs_nobility = {
@@ -232,6 +233,7 @@ monarchy = {
 
 				hormuz_navy_reform
 				oman_navy_reform
+				KBO_mowontiye_cidaram
 			}
 		}
 		state_and_religion = {

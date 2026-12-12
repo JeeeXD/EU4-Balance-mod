@@ -1183,3 +1183,7 @@ ZEN = "countries/Zenda.txt"
 
 WSR = "countries/West Rome.txt"
 ESR = "countries/East Rome.txt"
+
+KBN = "countries/Larde ye Nigerbe.txt"
+KBM = "countries/Larde ye Malibe.txt"
+KBC = "countries/Larde ye Kamerunbe.txt"

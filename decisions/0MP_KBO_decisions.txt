@@ -1,0 +1,345 @@
+country_decisions = {
+
+	establish_niger_chima = {
+		major = yes
+		color = {
+			83 176 204
+		}
+		potential = {
+			tag = KBO
+			mission_completed = KBO_the_chima
+			NOT = {
+				has_country_flag = KBO_established_niger_chima
+			}
+		}
+		provinces_to_highlight = {
+			culture_group = west_african
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		allow = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				culture_group = west_african
+			}
+			is_at_war = no
+		}
+		effect = {
+			custom_tooltip = KBN_expansion_tt
+			hidden_effect = {
+				every_province = {
+				limit = {
+					culture_group = west_african
+					OR = {
+						AND = {
+							owned_by = KBO
+							is_core = KBO
+						}
+						AND = {
+							owned_by_subject_of = KBO
+							NOT = { owned_by = KBN }
+						}
+					}
+				}
+				add_core = KBN
+				cede_province = KBN
+			}
+			}
+			create_subject = {
+				subject_type = chima
+				subject = KBN
+			}
+			KBO = {
+				set_country_flag = KBO_established_niger_chima
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	expand_niger_chima = {
+		major = yes
+		color = {
+			83 176 204
+		}
+		potential = {
+			tag = KBO
+			has_country_flag = KBO_established_niger_chima
+			KBN = {
+				is_subject_of = KBO
+			}
+		}
+		provinces_to_highlight = {
+			culture_group = west_african
+			country_or_non_sovereign_subject_holds = ROOT
+			NOT = { owned_by = KBN }
+		}
+		allow = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				culture_group = west_african
+				NOT = {
+					owned_by = KBN
+				}
+			}
+			is_at_war = no
+		}
+		effect = {
+			custom_tooltip = KBN_expansion_tt
+			hidden_effect = {
+				every_province = {
+				limit = {
+					culture_group = west_african
+					OR = {
+						AND = {
+							owned_by = KBO
+							is_core = KBO
+						}
+						AND = {
+							owned_by_subject_of = KBO
+							NOT = { owned_by = KBN }
+						}
+					}
+				}
+				add_core = KBN
+				cede_province = KBN
+				KBN = {
+					add_government_reform = chima
+				}
+			}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	establish_mali_chima = {
+		major = yes
+		color = {
+			83 176 204
+		}
+		potential = {
+			tag = KBO
+			mission_completed = KBO_the_chima
+			NOT = {
+				has_country_flag = KBO_established_mali_chima
+			}
+		}
+		provinces_to_highlight = {
+			culture_group = mande
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		allow = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				culture_group = mande
+			}
+			is_at_war = no
+		}
+		effect = {
+			custom_tooltip = KBN_expansion_tt
+			hidden_effect = {
+				every_province = {
+				limit = {
+					culture_group = mande
+					OR = {
+						AND = {
+							owned_by = KBO
+							is_core = KBO
+						}
+						AND = {
+							owned_by_subject_of = KBO
+							NOT = { owned_by = KBM }
+						}
+					}
+				}
+				add_core = KBM
+				cede_province = KBM
+			}
+			}
+			create_subject = {
+				subject_type = chima
+				subject = KBM
+			}
+			KBO = {
+				set_country_flag = KBO_established_mali_chima
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	expand_mali_chima = {
+		major = yes
+		color = {
+			83 176 204
+		}
+		potential = {
+			tag = KBO
+			has_country_flag = KBO_established_mali_chima
+			KBM = {
+				is_subject_of = KBO
+			}
+		}
+		provinces_to_highlight = {
+			culture_group = mande
+			country_or_non_sovereign_subject_holds = ROOT
+			NOT = { owned_by = KBM }
+		}
+		allow = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 1
+				culture_group = mande
+				NOT = {
+					owned_by = KBM
+				}
+			}
+			is_at_war = no
+		}
+		effect = {
+			custom_tooltip = KBN_expansion_tt
+			hidden_effect = {
+				every_province = {
+				limit = {
+					culture_group = mande
+					OR = {
+						AND = {
+							owned_by = KBO
+							is_core = KBO
+						}
+						AND = {
+							owned_by_subject_of = KBO
+							NOT = { owned_by = KBM }
+						}
+					}
+				}
+				add_core = KBM
+				cede_province = KBM
+				KBM = {
+					add_government_reform = chima
+				}
+			}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	establish_cameroon_chima = {
+		major = yes
+		color = {
+			83 176 204
+		}
+		potential = {
+			tag = KBO
+			mission_completed = KBO_the_chima
+			NOT = {
+				has_country_flag = KBO_established_cameroon_chima
+			}
+		}
+		provinces_to_highlight = {
+			culture_group = central_african
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		allow = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				culture_group = central_african
+			}
+			is_at_war = no
+		}
+		effect = {
+			custom_tooltip = KBN_expansion_tt
+			hidden_effect = {
+				every_province = {
+				limit = {
+					culture_group = central_african
+					OR = {
+						AND = {
+							owned_by = KBO
+							is_core = KBO
+						}
+						AND = {
+							owned_by_subject_of = KBO
+							NOT = { owned_by = KBC }
+						}
+					}
+				}
+				add_core = KBC
+				cede_province = KBC
+			}
+			}
+			create_subject = {
+				subject_type = chima
+				subject = KBC
+			}
+			KBO = {
+				set_country_flag = KBO_established_cameroon_chima
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	expand_cameroon_chima = {
+		major = yes
+		color = {
+			83 176 204
+		}
+		potential = {
+			tag = KBO
+			has_country_flag = KBO_established_cameroon_chima
+			KBC = {
+				is_subject_of = KBO
+			}
+		}
+		provinces_to_highlight = {
+			culture_group = central_african
+			country_or_non_sovereign_subject_holds = ROOT
+			NOT = { owned_by = KBC }
+		}
+		allow = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 1
+				culture_group = central_african
+				NOT = {
+					owned_by = KBC
+				}
+			}
+			is_at_war = no
+		}
+		effect = {
+			custom_tooltip = KBN_expansion_tt
+			hidden_effect = {
+				every_province = {
+				limit = {
+					culture_group = central_african
+					OR = {
+						AND = {
+							owned_by = KBO
+							is_core = KBO
+						}
+						AND = {
+							owned_by_subject_of = KBO
+							NOT = { owned_by = KBC }
+						}
+					}
+				}
+				add_core = KBC
+				cede_province = KBC
+				KBC = {
+					add_government_reform = chima
+				}
+			}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+}

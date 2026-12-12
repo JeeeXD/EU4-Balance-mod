@@ -254,8 +254,56 @@ kanem_bornu_1 = {
 			KBO_the_chima
 		}
 		provinces_to_highlight = { }
-		trigger = { }
-		effect = { }
+		trigger = { 
+			custom_trigger_tooltip = {
+				tooltip = KBO_established_niger_chima_tt
+				has_country_flag = KBO_established_niger_chima
+			}
+			custom_trigger_tooltip = {
+				tooltip = KBO_established_mali_chima_tt
+				has_country_flag = KBO_established_mali_chima
+			}
+			custom_trigger_tooltip = {
+				tooltip = KBO_established_cameroon_chima_tt
+				has_country_flag = KBO_established_cameroon_chima
+			}
+			KBO = {
+				all_subject_country = {
+					NOT = {
+						liberty_desire = 10
+					}
+					has_opinion = {
+						who = KBO
+						value = 190
+					}
+				}
+			}
+			OR = {
+				has_reform = representation_of_the_crown_reform
+				has_reform = influence_subject_reform
+				monthly_dip = 14
+			}
+		}
+		effect = {
+			KBN = {
+				add_country_modifier = {
+					name = KBO_buff_subjects
+					duration = -1
+				}
+			}
+			KBM = {
+				add_country_modifier = {
+					name = KBO_buff_subjects
+					duration = -1
+				}
+			}
+			KBC = {
+				add_country_modifier = {
+					name = KBO_buff_subjects
+					duration = -1
+				}
+			}
+		}
 	}
 
 	KBO_cheaper_integration = {
@@ -265,8 +313,26 @@ kanem_bornu_1 = {
 			KBO_has_lots_of_chima KBO_chima_loyalty
 		}
 		provinces_to_highlight = { }
-		trigger = { }
-		effect = { }
+		trigger = { 
+			army_size = 200
+			monthly_income = 200
+			OR = {
+				full_idea_group = diplomatic_ideas
+				full_idea_group = influence_ideas
+				AND = {
+					full_idea_group = court_ideas
+					monthly_dip = 14
+					ruler_has_personality = benevolent_personality
+				}
+			}
+			capital_scope = {
+				num_of_buildings_in_province = 8
+				development = 30
+			}
+		}
+		effect = { 
+			custom_tooltip = KBO_unlocks_mowontiye_cidaram_tt
+		}
 	}
 
 	KBO_centers_of_trade = {
@@ -705,9 +771,15 @@ kanem_bornu_2 = {
 		trigger = { 
 			diplomatic_reputation = 3
 			num_of_subjects = 2
+			custom_trigger_tooltip = {
+				tooltip = KBO_has_lenient_taxation_tt
+				KBO = {
+					has_country_modifier = lenient_taxation_modifier
+				}
+			}
 		}
 		effect = { 
-			
+			custom_tooltip = KBO_unlocks_chima_tt
 		}
 	}
 
@@ -718,8 +790,35 @@ kanem_bornu_2 = {
 			KBO_the_chima
 		}
 		provinces_to_highlight = { }
-		trigger = { }
-		effect = { }
+		trigger = { 
+			KBO = {
+				all_subject_country = {
+					NOT = {
+						liberty_desire = 10
+					}
+				}
+			}
+			OR = {
+				statesman = 2
+				monthly_dip = 10
+			}
+			any_subject_country = {
+				has_reform = chima
+				has_opinion = {
+					who = KBO
+					value = 190
+				}
+			}
+		}
+		effect = { 
+			custom_tooltip = KBO_chima_double_dev_tt
+			custom_tooltip = empty_tt
+			simple_dynamic_effect = {
+				first_custom_tooltip = "KBO_has_influence_ideas_tt"
+				first_limit = "KBO = { full_idea_group = influence_ideas }"
+				first_effect = "KBO = {  custom_tooltip = KBO_chima_gain_following_tt tooltip = { add_country_modifier = KBO_chima_dev }   add_country_flag = KBO_buff_chima_dev }"
+			}
+		}
 	}
 
 	KBO_a_third_capital = {

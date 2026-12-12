@@ -1,0 +1,10 @@
+government = monarchy
+add_government_reform = chima
+technology_group = sub_saharan
+unlock_cult = yemoja_cult
+unlock_cult = roog_cult
+unlock_cult = nyame_cult
+religion = sunni
+primary_culture = mali
+capital = 1124	# Gatiga, Gazargamu
+religious_school = maliki_school
