@@ -74,11 +74,11 @@ mdg_dockyards_modifier2 = {
 }
 
 mdg_shipyards_modifier1 = {
-	global_ship_cost = -0.15
+	local_ship_cost = -0.15
 }
 
 mdg_shipyards_modifier2 = {
-	global_ship_cost  = -0.25
+	local_ship_cost  = -0.25
 }
 
 mdg_impressement_modifier = {
