@@ -383,7 +383,17 @@ fabricate_ottoman_invasion_cb = {
 	require_acceptance = no
 
 	is_visible = {
-		has_government_attribute = has_eyalets
+		OR = {
+			has_government_attribute = has_eyalets
+			AND = {
+				OR = {
+					tag = ILK
+					tag = YUA
+					tag = MGE
+				}
+				was_tag = TUR
+			}
+		}
 	}
 	is_allowed = {
 		if = {
@@ -513,7 +523,17 @@ reign_in_eyalet = {
 	require_acceptance = yes
 
 	is_visible = {
-		has_government_attribute = has_eyalets
+		OR = {
+			has_government_attribute = has_eyalets
+			AND = {
+				OR = {
+					tag = ILK
+					tag = YUA
+					tag = MGE
+				}
+				was_tag = TUR
+			}
+		}
 		FROM = {
 			is_subject_of = ROOT
 			is_subject_of_type = eyalet
@@ -637,7 +657,17 @@ call_eyalet_into_wars = {
 	require_acceptance = no
 
 	is_visible = {
-		has_government_attribute = has_eyalets
+		OR = {
+			has_government_attribute = has_eyalets
+			AND = {
+				OR = {
+					tag = ILK
+					tag = YUA
+					tag = MGE
+				}
+				was_tag = TUR
+			}
+		}
 		FROM = {
 			is_subject_of = ROOT
 			is_subject_of_type = eyalet
@@ -1655,7 +1685,17 @@ grant_autonomy_to_core_eyalet = {
 	require_acceptance = no
 
 	is_visible = {
-		has_government_attribute = has_eyalets
+		OR = {
+			has_government_attribute = has_eyalets
+			AND = {
+				OR = {
+					tag = ILK
+					tag = YUA
+					tag = MGE
+				}
+				was_tag = TUR
+			}
+		}
 		FROM = {
 			is_subject_of = ROOT
 			is_subject_of_type = core_eyalet
@@ -1697,7 +1737,17 @@ promote_vassal_to_eyalet = {
 	alert_tooltip = promote_vassal_to_eyalet_alert_tooltip
 
 	is_visible = {
-		has_government_attribute = has_eyalets
+		OR = {
+			has_government_attribute = has_eyalets
+			AND = {
+				OR = {
+					tag = ILK
+					tag = YUA
+					tag = MGE
+				}
+				was_tag = TUR
+			}
+		}
 		FROM = {
 			is_subject_of = ROOT
 			is_subject_of_type = vassal

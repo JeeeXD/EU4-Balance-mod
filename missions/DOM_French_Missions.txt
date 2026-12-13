@@ -4,7 +4,13 @@ french_missions_1 = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination" 
 	}
@@ -393,7 +399,13 @@ french_missions_1_blank_hre = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		NOT = { has_country_flag = fra_shed_the_blood_of_the_saxon_man_flag }
 		NOT = { has_country_flag = fra_fufujoni_flag }
@@ -424,7 +436,13 @@ french_missions_1_kill_hre_path = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_country_flag =  fra_fufujoni_flag
 		NOT = { has_country_flag = fra_shed_the_blood_of_the_saxon_man_flag }
@@ -512,7 +530,13 @@ french_missions_1_hre_branch = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_country_flag = fra_shed_the_blood_of_the_saxon_man_flag
 		has_dlc = "Domination"
@@ -591,7 +615,13 @@ french_missions_1_Continuation_a = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 		
@@ -1269,12 +1299,21 @@ french_rev_missions_1 = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 		if = { 
 			limit = { has_dlc = "Emperor" }
-			is_revolution_target = yes 
+			OR = {
+				is_revolution_target = yes 
+				tag = AVE
+			}
 		}
 		else = { is_revolutionary = yes } 
 	}
@@ -1449,7 +1488,13 @@ french_missions_2 = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -1519,7 +1564,13 @@ french_missions_2_blank_hre = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		NOT = { has_country_flag = fra_shed_the_blood_of_the_saxon_man_flag }
 		NOT = { has_country_flag = fra_fufujoni_flag }
@@ -1566,7 +1617,13 @@ french_missions_2_charlemagne_path = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_country_flag = fra_shed_the_blood_of_the_saxon_man_flag
 		NOT = { has_country_flag = fra_fufujoni_flag }
@@ -1626,7 +1683,13 @@ french_missions_2_kill_hre_path = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		NOT = { has_country_flag = fra_shed_the_blood_of_the_saxon_man_flag }
 		has_country_flag = fra_fufujoni_flag
@@ -1692,7 +1755,13 @@ french_missions_2_Continuation_b = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -2233,12 +2302,21 @@ french_rev_missions_2 = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 		if = { 
 			limit = { has_dlc = "Emperor" }
-			is_revolution_target = yes 
+			OR = {
+				is_revolution_target = yes 
+				tag = AVE
+			}
 		}
 		else = { is_revolutionary = yes } 
 	}
@@ -2252,7 +2330,10 @@ french_rev_missions_2 = {
 			army_size_percentage = 0.9
 			if = {
 				limit = { has_dlc = "Emperor" } 
-				revolutionary_zeal = 50 
+				OR = {
+					revolutionary_zeal = 50 
+					tag = AVE
+				}
 			}
 			else = { 
 				stability = 3 
@@ -2429,7 +2510,13 @@ french_missions_3 = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -2541,7 +2628,13 @@ french_missions_3_blank_hre = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		NOT = { has_country_flag = fra_shed_the_blood_of_the_saxon_man_flag }
 		NOT = { has_country_flag = fra_fufujoni_flag }
@@ -2572,7 +2665,13 @@ french_missions_3_charlemagne_path = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_country_flag = fra_shed_the_blood_of_the_saxon_man_flag
 		NOT = { has_country_flag = fra_fufujoni_flag }
@@ -2696,7 +2795,13 @@ french_missions_3_kill_hre_path = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		NOT = { has_country_flag = fra_shed_the_blood_of_the_saxon_man_flag }
 		has_country_flag = fra_fufujoni_flag
@@ -2787,7 +2892,13 @@ french_missions_3_continuation_after_hre_missions = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -3180,7 +3291,13 @@ french_missions_3_normal_continued = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -3600,12 +3717,21 @@ french_rev_missions_3 = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 		if = { 
 			limit = { has_dlc = "Emperor" }
-			is_revolution_target = yes 
+			OR = {
+				is_revolution_target = yes 
+				tag = AVE
+			}
 		}
 		else = { is_revolutionary = yes } 
 	}
@@ -3690,7 +3816,7 @@ french_rev_missions_3 = {
 			NOT = { inflation = 0.1 } 
 			NOT = { corruption = 0.1 } 
 			NOT = { num_of_loans = 1 } 
-			has_idea = mandats_territoriaux
+			#has_idea = mandats_territoriaux
 		}
 		effect = {
 			add_country_modifier = { 
@@ -3739,7 +3865,13 @@ french_missions_4_normal = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -3805,7 +3937,13 @@ french_missions_4_branching = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		NOT = { has_country_flag = fra_chose_to_piss_off_pope_flag } 
 		NOT = { has_country_flag = fra_papal_lap_dop_flag }
@@ -3852,7 +3990,13 @@ french_missions_4_italian = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_country_flag = fra_chose_to_piss_off_pope_flag
 		has_dlc = "Domination"
@@ -4004,7 +4148,13 @@ french_missions_4_crusader_kings = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_country_flag = fra_papal_lap_dop_flag
 		has_dlc = "Domination"
@@ -4173,7 +4323,13 @@ french_missions_4_normal_continuation = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -4538,7 +4694,13 @@ french_missions_4_normal_contiuation = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -4878,12 +5040,21 @@ french_rev_missions_4 = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 		if = { 
 			limit = { has_dlc = "Emperor" }
-			is_revolution_target = yes 
+			OR = {
+				is_revolution_target = yes 
+				tag = AVE
+			}
 		}
 		else = { is_revolutionary = yes } 
 	}
@@ -5003,7 +5174,13 @@ french_missions_5_normal = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -5151,7 +5328,13 @@ french_missions_5_branching = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		NOT = { has_country_flag = fra_chose_to_piss_off_pope_flag } 
 		NOT = { has_country_flag = fra_papal_lap_dop_flag }
@@ -5182,7 +5365,13 @@ french_missions_5_italian = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_country_flag = fra_chose_to_piss_off_pope_flag
 		has_dlc = "Domination"
@@ -5219,7 +5408,13 @@ french_missions_5_crusader_kings = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_country_flag = fra_papal_lap_dop_flag
 		has_dlc = "Domination"
@@ -5326,7 +5521,13 @@ french_missions_5_continuation_normal_1 = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -5490,7 +5691,13 @@ fra_missions_5_continuation = {
 	generic = no 
 	ai = yes 
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 	}
@@ -6038,12 +6245,21 @@ french_rev_missions_5 = {
 	ai = yes
 	
 	potential = {
-		tag = FRA
+		OR = {
+			tag = FRA
+			AND = {
+				was_tag = FRA
+				tag = AVE
+			}
+		}
 		NOT = { map_setup = map_setup_random }
 		has_dlc = "Domination"
 		if = { 
 			limit = { has_dlc = "Emperor" }
-			is_revolution_target = yes 
+			OR = {
+				is_revolution_target = yes 
+				tag = AVE
+			}
 		}
 		else = { is_revolutionary = yes } 
 	}

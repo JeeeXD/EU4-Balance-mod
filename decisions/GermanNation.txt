@@ -156,7 +156,7 @@ country_decisions = {
 						has_country_flag = remove_germany_tech_requirement_flag
 					}
 				}
-				adm_tech = 18
+				adm_tech = 12
 			}
 			is_free_or_tributary_trigger = yes
 			is_nomad = no

@@ -10,6 +10,9 @@ eng_row_slot_1 = {
 	}
 	potential = {
 		has_dlc = "Domination"
+		NOT = {
+			 was_tag = FRA
+		}
 		OR = {
 			tag = ENG
 			tag = AVE
@@ -626,6 +629,9 @@ eng_row_slot_2 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			tag = ENG
@@ -711,6 +717,9 @@ gbr_row_slot_2 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -930,6 +939,9 @@ ave_row_slot_2 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -1114,6 +1126,9 @@ eng_row_slot_2_continuation = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			tag = ENG
@@ -1165,6 +1180,9 @@ gbr_row_slot_2_continuation = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -1229,6 +1247,9 @@ ave_row_slot_2_continuation = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -1367,6 +1388,9 @@ gbr_ave_hundred_years_mission = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			tag = ENG
@@ -1441,6 +1465,9 @@ gbr_row_3 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -1886,6 +1913,9 @@ ave_row_3 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -2454,6 +2484,9 @@ gbr_row_4 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -2969,6 +3002,9 @@ ave_row_4 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -3368,6 +3404,9 @@ gbr_ave_the_royal_court_slot = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			tag = ENG
@@ -3419,6 +3458,9 @@ gbr_row_5 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -3891,6 +3933,9 @@ ave_row_5 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			AND = {
@@ -4256,6 +4301,9 @@ gbr_ave_row_1 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			tag = ENG
@@ -4364,6 +4412,9 @@ gbr_ave_row_2 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			tag = ENG
@@ -4540,6 +4591,9 @@ gbr_ave_row_3 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			tag = ENG
@@ -4692,6 +4746,9 @@ gbr_ave_row_4 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			tag = ENG
@@ -4768,6 +4825,9 @@ gbr_ave_row_5 = {
 		has_dlc = "Domination"
 	}
 	potential = {
+		NOT = {
+			 was_tag = FRA
+		}
 		has_dlc = "Domination"
 		OR = {
 			tag = ENG

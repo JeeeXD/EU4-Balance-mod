@@ -636,7 +636,7 @@ guerilla_warfare = {
 		full_idea_group = quantity_ideas
 	}	
 	
-	manpower_in_culture_group_provinces = 0.15
+	manpower_in_accepted_culture_provinces = 0.15
 	land_morale = 0.1
 	
 	effect = {}

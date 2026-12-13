@@ -517,13 +517,13 @@ madagascar_2 = {
 			has_manufactory_trigger = no
 		}
 		trigger = { 
-			calc_true_if = {
+			num_of_owned_provinces_with = {
 				custom_trigger_tooltip = {
 					is_madagascar_province = yes
 					tooltip = is_madagascar_province_tooltip
 				}
 				has_manufactory_trigger = yes
-				amount = 15
+				value = 15
 			}
 		}
 		effect = { 
